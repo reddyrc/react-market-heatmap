@@ -1,0 +1,28 @@
+{
+  "name": "react-market-heatmap",
+  "version": "0.1.0",
+  "description": "A stock-market style heatmap for React: tiles sized by value, grouped by sector, colored by change. SVG, no dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "demo": "vite demo",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": ["react", "heatmap", "treemap", "squarify", "stocks", "finance", "svg"],
+  "peerDependencies": { "react": ">=18" },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.0"
+  }
+}
